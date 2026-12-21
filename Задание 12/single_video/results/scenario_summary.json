@@ -1,0 +1,9 @@
+{
+  "script": 5,
+  "matched": 4,
+  "false": 1,
+  "missed": 1,
+  "correct_person": 3,
+  "wrong_person": 0,
+  "known_rejected": 1
+}

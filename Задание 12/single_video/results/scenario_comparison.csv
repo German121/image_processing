@@ -1,0 +1,7 @@
+﻿type;expected_start_s;expected_end_s;expected_person;id;found_start_s;found_end_s;found_person;iou;event_status;identity_status
+food;0.0;19.4;P1;1;0.0;16.014;P1;0.825;Найдено;Верно
+phone_usage;45.75;55.0;P1;2;46.031;54.507;P1;0.916;Найдено;Верно
+drink;89.9;98.8;P1;;;;;;Пропущено;
+sleeping;131.25;150.25;P1;4;131.023;150.521;Неизвестный;0.974;Найдено;Из базы, но не опознан
+food;197.5;239.75;P1;5;199.768;239.266;P1;0.935;Найдено;Верно
+drink;;;;3;90.252;92.53;P1;;Ложное;
